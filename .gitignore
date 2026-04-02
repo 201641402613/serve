@@ -1,0 +1,9 @@
+node_modules/
+.env*
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 忽略 public 目录下具体的前端打包产物，可以视情况决定是否要提交 public 下的文件
+# public/
